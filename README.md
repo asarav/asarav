@@ -50,7 +50,7 @@ class Avinash:
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asarav&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=asarav&theme=tokyonight" alt="Top languages" height="195" />
   <img src="https://streak-stats.demolab.com?user=asarav&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
